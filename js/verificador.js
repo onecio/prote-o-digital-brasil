@@ -6,14 +6,19 @@
 const VerificadorGolpes = {
     // Configurações do verificador
     config: {
+        apiKeys: {
+            // IMPORTANTE: A chave de API não deve ser exposta no frontend em um ambiente de produção.
+            // Recomenda-se o uso de um backend para intermediar as chamadas à API do VirusTotal.
+            virustotal: '6da823d94305cb735a824b85e8f0cf2eaf67bf8781c85ec2bf335e2b84585b5b'
+        },
         apiEndpoints: {
-            reclameaqui: 'https://api.reclameaqui.com.br/detector',
-            virustotal: 'https://www.virustotal.com/vtapi/v2/url/report',
-            heuristic: '/api/verificador/heuristic'
+            reclameaqui: 'https://api.reclameaqui.com.br/detector', // Simulado
+            virustotal: 'https://www.virustotal.com/api/v3/urls',
+            heuristic: '/api/verificador/heuristic' // Simulado
         },
         timeouts: {
             reclameaqui: 5000,
-            virustotal: 8000,
+            virustotal: 15000,
             heuristic: 3000
         },
         riskLevels: {
@@ -409,30 +414,42 @@ const VerificadorGolpes = {
         });
     },
 
-    // Verificação VirusTotal (simulada)
+    // Verificação VirusTotal (real via backend)
+    /**
+     * Para funcionar, crie um endpoint backend (ex: /api/virustotal-proxy) que recebe a URL e faz a requisição para a API do VirusTotal.
+     * NUNCA exponha a chave de API no frontend!
+     * Exemplo de chamada backend (Node.js/Express):
+     *   POST /api/virustotal-proxy { url: 'https://exemplo.com' }
+     *   Header: 'x-apikey: SUA_CHAVE_VIRUSTOTAL'
+     *   Veja https://developers.virustotal.com/reference/scan-url e https://developers.virustotal.com/reference/url-info
+     */
     async checkVirusTotal(url) {
-        return new Promise((resolve, reject) => {
-            setTimeout(() => {
-                // Simulação de resposta da API do VirusTotal
-                const detections = Math.floor(Math.random() * 5);
-                const totalEngines = 70;
-                
-                const mockResponse = {
-                    source: 'virustotal',
-                    detections,
-                    totalEngines,
-                    confidence: 95
-                };
-
-                const riskScore = detections > 0 ? Math.min(detections * 20, 100) : 5;
-                
-                resolve({
-                    ...mockResponse,
-                    riskScore,
-                    details: `${detections}/${totalEngines} antivírus detectaram ameaças`
-                });
-            }, 3000 + Math.random() * 5000);
-        });
+        try {
+            const response = await fetch('/api/virustotal-proxy', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ url })
+            });
+            if (!response.ok) throw new Error('Erro ao consultar VirusTotal');
+            const data = await response.json();
+            // Espera-se que o backend retorne { detections, totalEngines, confidence }
+            const detections = data.detections || 0;
+            const totalEngines = data.totalEngines || 70;
+            const confidence = data.confidence || 95;
+            const riskScore = detections > 0 ? Math.min(detections * 20, 100) : 5;
+            return {
+                source: 'virustotal',
+                detections,
+                totalEngines,
+                confidence,
+                riskScore,
+                details: `${detections}/${totalEngines} antivírus detectaram ameaças`
+            };
+        } catch (err) {
+            return Promise.reject(new Error('Falha ao consultar VirusTotal: ' + err.message));
+        }
     },
 
     // Processar resultados das verificações

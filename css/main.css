@@ -1838,77 +1838,123 @@ body {
 /* ===== RESPONSIVIDADE E MEDIA QUERIES ===== */
 @media (max-width: 768px) {
     .hero-section {
-        padding: var(--spacing-16) 0;
-        min-height: 60vh;
+        padding: var(--spacing-10) 0;
+        min-height: 50vh;
     }
-    
     .hero-title {
-        font-size: var(--font-size-3xl);
+        font-size: var(--font-size-2xl);
     }
-    
     .hero-subtitle {
-        font-size: var(--font-size-base);
+        font-size: var(--font-size-sm);
     }
-    
     .verificador-interface {
-        padding: var(--spacing-6);
+        padding: var(--spacing-4);
     }
-    
     .cta-button {
         width: 100%;
-        max-width: 20rem;
+        max-width: 100%;
+        font-size: var(--font-size-base);
+        padding: var(--spacing-3) var(--spacing-4);
     }
-    
     .section-title {
-        font-size: var(--font-size-3xl);
+        font-size: var(--font-size-2xl);
     }
-    
     .header-tools .search-container {
         display: none;
     }
-    
     .emergency-button {
         padding: var(--spacing-2) var(--spacing-3);
-        font-size: var(--font-size-xs);
+        font-size: var(--font-size-sm);
+        min-width: 44px;
+        min-height: 44px;
     }
-    
     .emergency-button span {
         display: none;
+    }
+    .hero-stats {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-3);
+    }
+    .stat-card {
+        padding: var(--spacing-3);
+    }
+    .verification-result, .verification-history, .verificador-interface {
+        padding: var(--spacing-4);
+    }
+    .identificar-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-4);
+    }
+    .plataformas-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-4);
+    }
+    .denunciar-cards {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-4);
+    }
+    .noticias-filters {
+        flex-direction: column;
+        gap: var(--spacing-2);
+    }
+    .noticias-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-4);
+    }
+    .timeline-section {
+        padding: var(--spacing-4);
+    }
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-4);
+    }
+    .footer-bottom {
+        flex-direction: column;
+        gap: var(--spacing-2);
     }
 }
 
 @media (max-width: 480px) {
     .container {
-        padding: 0 var(--spacing-3);
+        padding: 0 var(--spacing-2);
     }
-    
     .hero-title {
-        font-size: var(--font-size-2xl);
+        font-size: var(--font-size-lg);
     }
-    
     .section-title {
-        font-size: var(--font-size-2xl);
+        font-size: var(--font-size-lg);
     }
-    
     .verificador-interface {
-        padding: var(--spacing-4);
+        padding: var(--spacing-2);
     }
-    
     .brand-text {
         display: none;
     }
-    
     .nav-link span {
         display: none;
     }
-    
     .hero-stats {
         grid-template-columns: 1fr;
-        gap: var(--spacing-4);
+        gap: var(--spacing-2);
     }
-    
     .stat-number {
-        font-size: var(--font-size-2xl);
+        font-size: var(--font-size-base);
+    }
+    .stat-card {
+        padding: var(--spacing-2);
+    }
+    .cta-button {
+        font-size: var(--font-size-sm);
+        padding: var(--spacing-2) var(--spacing-3);
+    }
+    .verification-result, .verification-history, .verificador-interface {
+        padding: var(--spacing-2);
+    }
+    .identificar-card, .denunciar-card {
+        padding: var(--spacing-2);
+    }
+    .noticias-card, .timeline-section {
+        padding: var(--spacing-2);
     }
 }
 
@@ -1956,8 +2002,9 @@ body {
 
 /* ===== ESTADOS DE FOCO E ACESSIBILIDADE ===== */
 *:focus {
-    outline: 2px solid var(--color-primary-500);
+    outline: 2px solid var(--color-primary-600);
     outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--color-primary-200);
 }
 
 button:focus,
@@ -1965,8 +2012,9 @@ a:focus,
 input:focus,
 textarea:focus,
 select:focus {
-    outline: 2px solid var(--color-primary-500);
+    outline: 2px solid var(--color-primary-600);
     outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--color-primary-200);
 }
 
 /* ===== PREFERÊNCIAS DE MOVIMENTO REDUZIDO ===== */
