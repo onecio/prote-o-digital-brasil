@@ -1,0 +1,268 @@
+{
+  "golpes": [
+    {
+      "id": "pix-001",
+      "nome": "Golpe do PIX Falso",
+      "categoria": "financeiro",
+      "severidade": "alta",
+      "descricao": "Criminosos enviam mensagens fingindo ser de bancos solicitando confirmação de PIX ou dados bancários",
+      "indicadores": [
+        "Mensagens urgentes sobre PIX",
+        "Solicitação de dados bancários",
+        "Links para sites falsos de bancos",
+        "Ameaças de bloqueio de conta"
+      ],
+      "prevencao": [
+        "Nunca clique em links de mensagens suspeitas",
+        "Acesse o banco sempre pelo app oficial",
+        "Bancos não solicitam dados por mensagem",
+        "Confirme diretamente com o banco"
+      ],
+      "exemplos": [
+        "Seu PIX foi bloqueado. Clique aqui para regularizar",
+        "Confirme seus dados para receber PIX de R$ 1.000",
+        "PIX suspeito detectado. Valide sua conta"
+      ],
+      "tags": ["pix", "banco", "financeiro", "urgente"],
+      "dataAtualizacao": "2025-01-07",
+      "fontes": ["Banco Central", "Febraban", "Polícia Federal"]
+    },
+    {
+      "id": "whatsapp-001",
+      "nome": "Golpe da Clonagem do WhatsApp",
+      "categoria": "social",
+      "severidade": "alta",
+      "descricao": "Criminosos se passam por conhecidos para solicitar código de verificação do WhatsApp",
+      "indicadores": [
+        "Mensagem de conhecido pedindo código",
+        "Urgência para enviar código de 6 dígitos",
+        "Desculpas sobre problema no celular",
+        "Solicitação por SMS ou ligação"
+      ],
+      "prevencao": [
+        "Nunca compartilhe código de verificação",
+        "Confirme por ligação antes de enviar",
+        "Ative verificação em duas etapas",
+        "Desconfie de pedidos urgentes"
+      ],
+      "exemplos": [
+        "Oi, meu celular quebrou. Pode me enviar o código que chegou aí?",
+        "Preciso do código de 6 dígitos que chegou no seu WhatsApp",
+        "Estou com problema no WhatsApp, me ajuda?"
+      ],
+      "tags": ["whatsapp", "clonagem", "codigo", "social"],
+      "dataAtualizacao": "2025-01-07",
+      "fontes": ["WhatsApp", "Safernet", "Delegacia de Crimes Eletrônicos"]
+    },
+    {
+      "id": "site-001",
+      "nome": "Sites Falsos de Lojas",
+      "categoria": "ecommerce",
+      "severidade": "media",
+      "descricao": "Sites que imitam lojas conhecidas para roubar dados de cartão e dinheiro",
+      "indicadores": [
+        "URL diferente da loja oficial",
+        "Preços muito abaixo do mercado",
+        "Site com erros de português",
+        "Falta de informações da empresa",
+        "Pagamento apenas por PIX ou boleto"
+      ],
+      "prevencao": [
+        "Verifique a URL oficial da loja",
+        "Pesquise a reputação no ReclameAqui",
+        "Desconfie de preços muito baixos",
+        "Use cartões com limite baixo",
+        "Verifique certificado SSL"
+      ],
+      "exemplos": [
+        "magazineluiza-ofertas.com.br",
+        "americanas-promocao.net",
+        "casasbahia-desconto.org"
+      ],
+      "tags": ["site", "falso", "loja", "ecommerce"],
+      "dataAtualizacao": "2025-01-07",
+      "fontes": ["E-commerce Brasil", "Procon", "Delegacia de Crimes Eletrônicos"]
+    },
+    {
+      "id": "email-001",
+      "nome": "Phishing por E-mail",
+      "categoria": "phishing",
+      "severidade": "alta",
+      "descricao": "E-mails falsos que imitam empresas para roubar dados pessoais e senhas",
+      "indicadores": [
+        "Remetente suspeito ou genérico",
+        "Urgência para atualizar dados",
+        "Links para sites não oficiais",
+        "Solicitação de senhas por e-mail",
+        "Ameaças de bloqueio de conta"
+      ],
+      "prevencao": [
+        "Verifique o remetente cuidadosamente",
+        "Não clique em links suspeitos",
+        "Acesse sites digitando a URL",
+        "Empresas não pedem senhas por e-mail",
+        "Use autenticação em duas etapas"
+      ],
+      "exemplos": [
+        "Sua conta será bloqueada em 24h",
+        "Atualize seus dados para continuar usando",
+        "Confirme sua identidade clicando aqui"
+      ],
+      "tags": ["email", "phishing", "dados", "senha"],
+      "dataAtualizacao": "2025-01-07",
+      "fontes": ["Cert.br", "Safernet", "Polícia Federal"]
+    },
+    {
+      "id": "investimento-001",
+      "nome": "Golpe do Investimento Falso",
+      "categoria": "financeiro",
+      "severidade": "alta",
+      "descricao": "Promessas de lucros altos e garantidos em investimentos inexistentes",
+      "indicadores": [
+        "Promessa de lucro garantido",
+        "Retorno muito acima do mercado",
+        "Pressão para investir rapidamente",
+        "Falta de regulamentação CVM",
+        "Depoimentos falsos de sucesso"
+      ],
+      "prevencao": [
+        "Desconfie de lucros garantidos",
+        "Verifique regulamentação na CVM",
+        "Pesquise a empresa e sócios",
+        "Não invista sob pressão",
+        "Consulte especialistas independentes"
+      ],
+      "exemplos": [
+        "Ganhe 30% ao mês garantido",
+        "Investimento sem risco com lucro certo",
+        "Oportunidade única por tempo limitado"
+      ],
+      "tags": ["investimento", "financeiro", "piramide", "lucro"],
+      "dataAtualizacao": "2025-01-07",
+      "fontes": ["CVM", "Banco Central", "Polícia Federal"]
+    },
+    {
+      "id": "telefone-001",
+      "nome": "Golpe do Falso Sequestro",
+      "categoria": "social",
+      "severidade": "alta",
+      "descricao": "Ligações falsas informando sequestro de familiar para extorquir dinheiro",
+      "indicadores": [
+        "Ligação de número desconhecido",
+        "Informação de sequestro de familiar",
+        "Pedido urgente de dinheiro",
+        "Proibição de desligar ou falar com outros",
+        "Solicitação de PIX ou depósito"
+      ],
+      "prevencao": [
+        "Mantenha a calma e não entre em pânico",
+        "Tente contatar o familiar diretamente",
+        "Peça detalhes específicos sobre a pessoa",
+        "Nunca transfira dinheiro sem confirmar",
+        "Procure ajuda de outras pessoas"
+      ],
+      "exemplos": [
+        "Seu filho está comigo, se quiser vê-lo vivo...",
+        "Sua esposa sofreu um acidente e precisa de dinheiro",
+        "Não desligue ou chamo a polícia"
+      ],
+      "tags": ["telefone", "sequestro", "familia", "extorsao"],
+      "dataAtualizacao": "2025-01-07",
+      "fontes": ["Polícia Civil", "Polícia Federal", "Safernet"]
+    },
+    {
+      "id": "cupom-001",
+      "nome": "Golpe do Cupom Falso",
+      "categoria": "social",
+      "severidade": "media",
+      "descricao": "Mensagens com cupons falsos de desconto para roubar dados pessoais",
+      "indicadores": [
+        "Cupons de desconto muito altos",
+        "Mensagens virais no WhatsApp",
+        "Links para sites suspeitos",
+        "Solicitação de dados pessoais",
+        "Prazo muito curto para usar"
+      ],
+      "prevencao": [
+        "Verifique cupons no site oficial",
+        "Desconfie de descontos muito altos",
+        "Não compartilhe dados pessoais",
+        "Pesquise sobre a promoção online",
+        "Use apenas cupons de fontes confiáveis"
+      ],
+      "exemplos": [
+        "Cupom de 90% de desconto - válido só hoje!",
+        "Ganhe R$ 500 em compras - clique aqui",
+        "Promoção exclusiva para você!"
+      ],
+      "tags": ["cupom", "desconto", "whatsapp", "dados"],
+      "dataAtualizacao": "2025-01-07",
+      "fontes": ["Procon", "E-commerce Brasil", "Safernet"]
+    },
+    {
+      "id": "cartao-001",
+      "nome": "Golpe da Maquininha Clonada",
+      "categoria": "financeiro",
+      "severidade": "alta",
+      "descricao": "Clonagem de cartões através de maquininhas modificadas ou skimmers",
+      "indicadores": [
+        "Maquininha com aparência estranha",
+        "Demora excessiva no processamento",
+        "Solicitação para passar várias vezes",
+        "Equipamento solto ou mal fixado",
+        "Vendedor nervoso ou apressado"
+      ],
+      "prevencao": [
+        "Observe a maquininha antes de usar",
+        "Prefira pagamentos por aproximação",
+        "Cubra a senha ao digitar",
+        "Monitore extratos regularmente",
+        "Use cartões com limite baixo"
+      ],
+      "exemplos": [
+        "Maquininha com dispositivo extra acoplado",
+        "Leitor de cartão solto ou modificado",
+        "Câmera escondida próxima ao teclado"
+      ],
+      "tags": ["cartao", "clonagem", "maquininha", "skimmer"],
+      "dataAtualizacao": "2025-01-07",
+      "fontes": ["Febraban", "Polícia Federal", "Bancos"]
+    }
+  ],
+  "estatisticas": {
+    "totalGolpes": 8,
+    "categorias": {
+      "financeiro": 4,
+      "social": 3,
+      "ecommerce": 1,
+      "phishing": 1
+    },
+    "severidade": {
+      "alta": 6,
+      "media": 2,
+      "baixa": 0
+    },
+    "ultimaAtualizacao": "2025-01-07T15:30:00Z"
+  },
+  "alertas": [
+    {
+      "id": "alerta-001",
+      "tipo": "urgente",
+      "titulo": "Novo golpe do cupom falso em alta",
+      "descricao": "Aumento de 300% em tentativas de golpe usando cupons falsos no WhatsApp",
+      "dataInicio": "2025-01-07",
+      "dataFim": "2025-01-14",
+      "golpesRelacionados": ["cupom-001"]
+    },
+    {
+      "id": "alerta-002",
+      "tipo": "informativo",
+      "titulo": "Período de maior atividade de golpes PIX",
+      "descricao": "Início do ano apresenta aumento de tentativas de golpe via PIX",
+      "dataInicio": "2025-01-01",
+      "dataFim": "2025-01-31",
+      "golpesRelacionados": ["pix-001"]
+    }
+  ]
+}
+

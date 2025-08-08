@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+                           http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- Página Principal -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://protecaodigitalbrasil.gov.br/assets/images/hero-banner.jpg</image:loc>
+      <image:title>Proteção Digital Brasil - Portal de Combate a Golpes</image:title>
+      <image:caption>Portal brasileiro de vanguarda contra golpes digitais</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Verificador de Golpes -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#verificar</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Sistema de Denúncias -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#denunciar</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Educação e Prevenção -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#educacao</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Notícias e Alertas -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#noticias</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Protocolo de Emergência -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#emergencia</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Órgãos e Parcerias -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#orgaos</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Ferramentas -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#ferramentas</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Sobre o Projeto -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#sobre</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Contato -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#contato</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Seções Específicas por Público -->
+  
+  <!-- Idosos -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#idosos</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Empresários -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#empresarios</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Jovens -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#jovens</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Educadores -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#educadores</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Guias Específicos -->
+  
+  <!-- Como usar ReclameAqui -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#guia-reclameaqui</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Como usar VirusTotal -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#guia-virustotal</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Identificar Links Maliciosos -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#identificar-links</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Identificar URLs Maliciosas -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#identificar-urls</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Tipos de Golpes -->
+  
+  <!-- Golpe do PIX -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#golpe-pix</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Golpe do WhatsApp -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#golpe-whatsapp</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Sites Falsos -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#sites-falsos</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Phishing -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#phishing</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Recursos Técnicos -->
+  
+  <!-- API de Verificação -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#api</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Documentação -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#documentacao</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Estatísticas -->
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#estatisticas</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Notícias Específicas (exemplos) -->
+  
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#noticia-1</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.4</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Proteção Digital Brasil</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2025-01-07T14:30:00-03:00</news:publication_date>
+      <news:title>Novo golpe do falso cupom de desconto no WhatsApp</news:title>
+      <news:keywords>golpe, whatsapp, cupom, desconto, segurança digital</news:keywords>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#noticia-2</loc>
+    <lastmod>2025-01-06</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.4</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Proteção Digital Brasil</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2025-01-06T16:45:00-03:00</news:publication_date>
+      <news:title>Golpe do PIX: como se proteger das novas modalidades</news:title>
+      <news:keywords>pix, golpe, banco, transferência, segurança</news:keywords>
+    </news:news>
+  </url>
+
+  <!-- Páginas de Política e Termos -->
+  
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#privacidade</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#termos</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://protecaodigitalbrasil.gov.br/#acessibilidade</loc>
+    <lastmod>2025-01-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+</urlset>
+

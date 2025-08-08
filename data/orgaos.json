@@ -1,0 +1,420 @@
+{
+  "orgaosOficiais": [
+    {
+      "id": "pf",
+      "nome": "Polícia Federal",
+      "sigla": "PF",
+      "categoria": "seguranca",
+      "descricao": "Órgão responsável por investigar crimes cibernéticos e fraudes digitais em âmbito federal",
+      "servicos": [
+        "Denúncia de crimes cibernéticos",
+        "Investigação de fraudes online",
+        "Combate ao crime organizado digital",
+        "Proteção de dados pessoais"
+      ],
+      "contatos": {
+        "site": "https://www.gov.br/pf/pt-br",
+        "denuncia": "https://www.gov.br/pf/pt-br/servicos/denuncia-online",
+        "telefone": "194",
+        "email": "denuncia@pf.gov.br"
+      },
+      "comoUsar": [
+        "Acesse o site oficial da Polícia Federal",
+        "Clique em 'Denúncia Online'",
+        "Preencha o formulário com detalhes do crime",
+        "Anexe evidências (prints, e-mails, etc.)",
+        "Acompanhe o protocolo gerado"
+      ],
+      "tiposAtendimento": [
+        "Crimes contra o sistema financeiro",
+        "Fraudes em licitações",
+        "Crimes cibernéticos",
+        "Lavagem de dinheiro",
+        "Estelionato qualificado"
+      ],
+      "horarioFuncionamento": "24 horas (online)",
+      "tempoResposta": "5-15 dias úteis",
+      "documentosNecessarios": [
+        "RG ou CPF",
+        "Comprovante de residência",
+        "Evidências do crime (prints, e-mails, etc.)",
+        "Boletim de ocorrência (se houver)"
+      ]
+    },
+    {
+      "id": "anatel",
+      "nome": "Agência Nacional de Telecomunicações",
+      "sigla": "ANATEL",
+      "categoria": "telecomunicacoes",
+      "descricao": "Órgão regulador responsável por fiscalizar e regular os serviços de telecomunicações",
+      "servicos": [
+        "Bloqueio de chamadas indesejadas",
+        "Denúncia de spam telefônico",
+        "Reclamações sobre operadoras",
+        "Cadastro Não Me Perturbe"
+      ],
+      "contatos": {
+        "site": "https://www.gov.br/anatel/pt-br",
+        "atendimento": "https://sistemas.anatel.gov.br/sis/",
+        "telefone": "1331",
+        "email": "biblioteca@anatel.gov.br"
+      },
+      "comoUsar": [
+        "Acesse o Sistema de Atendimento da Anatel",
+        "Faça seu cadastro ou login",
+        "Selecione o tipo de solicitação",
+        "Preencha os dados da reclamação",
+        "Acompanhe o protocolo pelo site"
+      ],
+      "tiposAtendimento": [
+        "Chamadas indesejadas",
+        "SMS spam",
+        "Problemas com operadoras",
+        "Cobrança indevida",
+        "Qualidade do serviço"
+      ],
+      "horarioFuncionamento": "24 horas (online), 8h-20h (telefone)",
+      "tempoResposta": "5-10 dias úteis",
+      "documentosNecessarios": [
+        "CPF",
+        "Número de telefone",
+        "Dados da operadora",
+        "Comprovantes (se houver)"
+      ]
+    },
+    {
+      "id": "bc",
+      "nome": "Banco Central do Brasil",
+      "sigla": "BCB",
+      "categoria": "financeiro",
+      "descricao": "Autoridade monetária responsável por regular o sistema financeiro nacional",
+      "servicos": [
+        "Denúncia de fraudes financeiras",
+        "Reclamações sobre bancos",
+        "Informações sobre PIX",
+        "Consulta ao SCR"
+      ],
+      "contatos": {
+        "site": "https://www.bcb.gov.br",
+        "atendimento": "https://www.bcb.gov.br/acessoinformacao/registrar_reclamacao",
+        "telefone": "145",
+        "email": "cidadania@bcb.gov.br"
+      },
+      "comoUsar": [
+        "Acesse o site do Banco Central",
+        "Vá em 'Atendimento ao Cidadão'",
+        "Escolha 'Registrar Reclamação'",
+        "Preencha o formulário detalhadamente",
+        "Guarde o número do protocolo"
+      ],
+      "tiposAtendimento": [
+        "Fraudes com PIX",
+        "Problemas bancários",
+        "Cobrança abusiva",
+        "Cartão de crédito",
+        "Financiamentos"
+      ],
+      "horarioFuncionamento": "24 horas (online), 8h-17h (telefone)",
+      "tempoResposta": "10-15 dias úteis",
+      "documentosNecessarios": [
+        "CPF",
+        "Dados bancários",
+        "Comprovantes da transação",
+        "Histórico do problema"
+      ]
+    },
+    {
+      "id": "procon",
+      "nome": "Programa de Proteção e Defesa do Consumidor",
+      "sigla": "PROCON",
+      "categoria": "consumidor",
+      "descricao": "Órgão de defesa do consumidor que atua na proteção dos direitos dos consumidores",
+      "servicos": [
+        "Reclamações contra empresas",
+        "Mediação de conflitos",
+        "Orientação ao consumidor",
+        "Fiscalização de estabelecimentos"
+      ],
+      "contatos": {
+        "site": "https://www.procon.sp.gov.br",
+        "atendimento": "Varia por estado",
+        "telefone": "151",
+        "email": "Varia por estado"
+      },
+      "comoUsar": [
+        "Procure o Procon do seu estado",
+        "Acesse o site ou vá presencialmente",
+        "Registre sua reclamação",
+        "Apresente documentos comprobatórios",
+        "Acompanhe o andamento"
+      ],
+      "tiposAtendimento": [
+        "Compras online fraudulentas",
+        "Produtos defeituosos",
+        "Serviços não prestados",
+        "Cobrança indevida",
+        "Propaganda enganosa"
+      ],
+      "horarioFuncionamento": "8h-17h (varia por estado)",
+      "tempoResposta": "10-30 dias úteis",
+      "documentosNecessarios": [
+        "RG e CPF",
+        "Comprovante de compra",
+        "Comprovante de residência",
+        "Evidências do problema"
+      ]
+    },
+    {
+      "id": "falabr",
+      "nome": "Fala.BR - Plataforma Integrada de Ouvidoria",
+      "sigla": "Fala.BR",
+      "categoria": "governo",
+      "descricao": "Plataforma unificada para manifestações aos órgãos públicos federais",
+      "servicos": [
+        "Denúncias a órgãos públicos",
+        "Reclamações sobre serviços públicos",
+        "Sugestões de melhoria",
+        "Solicitação de informações"
+      ],
+      "contatos": {
+        "site": "https://falabr.cgu.gov.br",
+        "telefone": "126",
+        "email": "falabr@cgu.gov.br"
+      },
+      "comoUsar": [
+        "Acesse a plataforma Fala.BR",
+        "Escolha o órgão destinatário",
+        "Selecione o tipo de manifestação",
+        "Preencha o formulário",
+        "Acompanhe pelo protocolo"
+      ],
+      "tiposAtendimento": [
+        "Denúncia de irregularidades",
+        "Reclamação de serviços",
+        "Elogio a servidores",
+        "Sugestão de melhoria",
+        "Pedido de informação"
+      ],
+      "horarioFuncionamento": "24 horas (online)",
+      "tempoResposta": "20 dias úteis",
+      "documentosNecessarios": [
+        "CPF (opcional para denúncias)",
+        "Dados do problema",
+        "Evidências (se houver)"
+      ]
+    },
+    {
+      "id": "safernet",
+      "nome": "SaferNet Brasil",
+      "sigla": "SaferNet",
+      "categoria": "ong",
+      "descricao": "Organização civil que atua na promoção dos direitos humanos na internet",
+      "servicos": [
+        "Denúncia de crimes na internet",
+        "Educação digital",
+        "Helpline para vítimas",
+        "Pesquisas sobre segurança"
+      ],
+      "contatos": {
+        "site": "https://new.safernet.org.br",
+        "denuncia": "https://new.safernet.org.br/denuncie",
+        "helpline": "https://helpline.org.br",
+        "email": "contato@safernet.org.br"
+      },
+      "comoUsar": [
+        "Acesse o site da SaferNet",
+        "Clique em 'Denuncie'",
+        "Escolha a categoria do crime",
+        "Preencha o formulário",
+        "Envie evidências se possível"
+      ],
+      "tiposAtendimento": [
+        "Pornografia infantil",
+        "Cyberbullying",
+        "Discriminação online",
+        "Crimes de ódio",
+        "Vazamento de dados"
+      ],
+      "horarioFuncionamento": "24 horas (online)",
+      "tempoResposta": "Imediato para casos urgentes",
+      "documentosNecessarios": [
+        "URL do conteúdo",
+        "Prints de tela",
+        "Descrição detalhada",
+        "Dados opcionais do denunciante"
+      ]
+    },
+    {
+      "id": "cvm",
+      "nome": "Comissão de Valores Mobiliários",
+      "sigla": "CVM",
+      "categoria": "financeiro",
+      "descricao": "Órgão regulador do mercado de capitais brasileiro",
+      "servicos": [
+        "Denúncia de pirâmides financeiras",
+        "Verificação de empresas regulamentadas",
+        "Orientação sobre investimentos",
+        "Combate a fraudes financeiras"
+      ],
+      "contatos": {
+        "site": "https://www.gov.br/cvm/pt-br",
+        "denuncia": "https://www.gov.br/cvm/pt-br/canais_atendimento/denuncia",
+        "telefone": "(21) 3554-8686",
+        "email": "denuncia@cvm.gov.br"
+      },
+      "comoUsar": [
+        "Acesse o site da CVM",
+        "Vá em 'Canais de Atendimento'",
+        "Clique em 'Denúncia'",
+        "Preencha o formulário específico",
+        "Anexe documentos comprobatórios"
+      ],
+      "tiposAtendimento": [
+        "Pirâmides financeiras",
+        "Investimentos irregulares",
+        "Ofertas públicas ilegais",
+        "Manipulação de mercado",
+        "Uso de informação privilegiada"
+      ],
+      "horarioFuncionamento": "9h-18h (dias úteis)",
+      "tempoResposta": "15-30 dias úteis",
+      "documentosNecessarios": [
+        "Dados da empresa/pessoa",
+        "Evidências da irregularidade",
+        "Documentos do investimento",
+        "Dados do denunciante"
+      ]
+    },
+    {
+      "id": "febraban",
+      "nome": "Federação Brasileira de Bancos",
+      "sigla": "FEBRABAN",
+      "categoria": "financeiro",
+      "descricao": "Entidade representativa do setor bancário brasileiro",
+      "servicos": [
+        "Orientações sobre segurança bancária",
+        "Informações sobre PIX",
+        "Prevenção de fraudes",
+        "Educação financeira"
+      ],
+      "contatos": {
+        "site": "https://portal.febraban.org.br",
+        "telefone": "(11) 3244-9500",
+        "email": "febraban@febraban.org.br"
+      },
+      "comoUsar": [
+        "Acesse o portal da Febraban",
+        "Procure por 'Segurança'",
+        "Consulte materiais educativos",
+        "Use o canal de orientações",
+        "Compartilhe informações"
+      ],
+      "tiposAtendimento": [
+        "Orientação sobre golpes",
+        "Informações sobre PIX",
+        "Segurança bancária",
+        "Educação financeira",
+        "Prevenção de fraudes"
+      ],
+      "horarioFuncionamento": "9h-18h (dias úteis)",
+      "tempoResposta": "Informativo (não atende denúncias)",
+      "documentosNecessarios": [
+        "Não aplicável (informativo)"
+      ]
+    }
+  ],
+  "ferramentasVerificacao": [
+    {
+      "id": "reclameaqui",
+      "nome": "ReclameAqui",
+      "categoria": "verificacao",
+      "descricao": "Plataforma para verificar reputação de empresas e fazer reclamações",
+      "url": "https://www.reclameaqui.com.br",
+      "comoUsar": [
+        "Acesse o site ReclameAqui",
+        "Digite o nome da empresa na busca",
+        "Verifique a nota de reputação",
+        "Leia reclamações de outros consumidores",
+        "Analise as respostas da empresa"
+      ],
+      "indicadores": [
+        "Nota de reputação (0-10)",
+        "Número de reclamações",
+        "Tempo de resposta da empresa",
+        "Índice de solução",
+        "Voltariam a fazer negócio"
+      ],
+      "interpretacao": {
+        "excelente": "Nota 8.5-10: Empresa confiável",
+        "boa": "Nota 7-8.4: Empresa com boa reputação",
+        "regular": "Nota 5-6.9: Cuidado, verifique bem",
+        "ruim": "Nota 0-4.9: Alto risco, evite"
+      }
+    },
+    {
+      "id": "virustotal",
+      "nome": "VirusTotal",
+      "categoria": "verificacao",
+      "descricao": "Serviço que analisa arquivos e URLs suspeitas com múltiplos antivírus",
+      "url": "https://www.virustotal.com",
+      "comoUsar": [
+        "Acesse o VirusTotal",
+        "Cole a URL suspeita na caixa de busca",
+        "Clique em 'Analisar'",
+        "Aguarde o resultado da análise",
+        "Verifique quantos antivírus detectaram ameaças"
+      ],
+      "indicadores": [
+        "Número de detecções",
+        "Total de antivírus consultados",
+        "Tipo de ameaça detectada",
+        "Data da última análise",
+        "Reputação da URL"
+      ],
+      "interpretacao": {
+        "seguro": "0 detecções: Provavelmente seguro",
+        "suspeito": "1-3 detecções: Investigar melhor",
+        "perigoso": "4+ detecções: Evitar completamente"
+      }
+    },
+    {
+      "id": "google-safe",
+      "nome": "Google Safe Browsing",
+      "categoria": "verificacao",
+      "descricao": "Serviço do Google que identifica sites perigosos",
+      "url": "https://transparencyreport.google.com/safe-browsing/search",
+      "comoUsar": [
+        "Acesse o Transparency Report do Google",
+        "Vá em 'Safe Browsing'",
+        "Digite a URL na busca",
+        "Verifique o status de segurança",
+        "Leia os detalhes se houver problemas"
+      ],
+      "indicadores": [
+        "Status de segurança",
+        "Tipo de ameaça",
+        "Data da detecção",
+        "Histórico de problemas"
+      ],
+      "interpretacao": {
+        "seguro": "Nenhum problema detectado",
+        "perigoso": "Site marcado como perigoso",
+        "suspeito": "Atividade suspeita detectada"
+      }
+    }
+  ],
+  "estatisticas": {
+    "totalOrgaos": 8,
+    "categorias": {
+      "seguranca": 1,
+      "telecomunicacoes": 1,
+      "financeiro": 3,
+      "consumidor": 1,
+      "governo": 1,
+      "ong": 1
+    },
+    "ferramentasVerificacao": 3,
+    "ultimaAtualizacao": "2025-01-07T16:00:00Z"
+  }
+}
+

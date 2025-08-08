@@ -1,0 +1,235 @@
+# Proteção Digital Brasil - Configurações do Servidor
+# Arquivo .htaccess para otimização e segurança
+
+# ===== CONFIGURAÇÕES DE SEGURANÇA =====
+
+# Prevenir acesso a arquivos sensíveis
+<Files ~ "^\.">
+    Order allow,deny
+    Deny from all
+</Files>
+
+<Files ~ "\.(env|log|config|bak|backup|sql|db)$">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Proteger arquivos de configuração
+<Files "package.json">
+    Order allow,deny
+    Deny from all
+</Files>
+
+<Files "package-lock.json">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Headers de segurança
+<IfModule mod_headers.c>
+    # Prevenir XSS
+    Header always set X-XSS-Protection "1; mode=block"
+    
+    # Prevenir MIME sniffing
+    Header always set X-Content-Type-Options "nosniff"
+    
+    # Prevenir clickjacking
+    Header always set X-Frame-Options "SAMEORIGIN"
+    
+    # Política de referrer
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    
+    # Política de permissões
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+    
+    # Content Security Policy
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https:; frame-src 'self' https://www.google.com;"
+</IfModule>
+
+# ===== CONFIGURAÇÕES DE PERFORMANCE =====
+
+# Compressão GZIP
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/plain
+    AddOutputFilterByType DEFLATE text/html
+    AddOutputFilterByType DEFLATE text/xml
+    AddOutputFilterByType DEFLATE text/css
+    AddOutputFilterByType DEFLATE text/javascript
+    AddOutputFilterByType DEFLATE application/xml
+    AddOutputFilterByType DEFLATE application/xhtml+xml
+    AddOutputFilterByType DEFLATE application/rss+xml
+    AddOutputFilterByType DEFLATE application/javascript
+    AddOutputFilterByType DEFLATE application/x-javascript
+    AddOutputFilterByType DEFLATE application/json
+    AddOutputFilterByType DEFLATE application/ld+json
+</IfModule>
+
+# Cache de arquivos estáticos
+<IfModule mod_expires.c>
+    ExpiresActive On
+    
+    # Imagens
+    ExpiresByType image/jpg "access plus 1 month"
+    ExpiresByType image/jpeg "access plus 1 month"
+    ExpiresByType image/gif "access plus 1 month"
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType image/webp "access plus 1 month"
+    ExpiresByType image/svg+xml "access plus 1 month"
+    ExpiresByType image/x-icon "access plus 1 year"
+    
+    # CSS e JavaScript
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType text/javascript "access plus 1 month"
+    
+    # Fontes
+    ExpiresByType font/woff "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType application/font-woff "access plus 1 year"
+    ExpiresByType application/font-woff2 "access plus 1 year"
+    
+    # Documentos
+    ExpiresByType application/pdf "access plus 1 month"
+    ExpiresByType application/json "access plus 1 day"
+    ExpiresByType application/xml "access plus 1 day"
+    
+    # HTML
+    ExpiresByType text/html "access plus 1 hour"
+</IfModule>
+
+# Cache Control Headers
+<IfModule mod_headers.c>
+    # Cache para recursos estáticos
+    <FilesMatch "\.(css|js|png|jpg|jpeg|gif|webp|svg|woff|woff2|ttf|eot)$">
+        Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+    
+    # Cache para HTML
+    <FilesMatch "\.(html|htm)$">
+        Header set Cache-Control "public, max-age=3600"
+    </FilesMatch>
+    
+    # No cache para arquivos dinâmicos
+    <FilesMatch "\.(json|xml)$">
+        Header set Cache-Control "public, max-age=86400"
+    </FilesMatch>
+</IfModule>
+
+# ===== CONFIGURAÇÕES DE URL =====
+
+# Habilitar mod_rewrite
+RewriteEngine On
+
+# Forçar HTTPS (descomente em produção)
+# RewriteCond %{HTTPS} off
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Remover www (descomente se necessário)
+# RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
+# RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
+
+# URLs amigáveis para seções
+RewriteRule ^verificar/?$ /#verificar [R=301,L]
+RewriteRule ^denunciar/?$ /#denunciar [R=301,L]
+RewriteRule ^educacao/?$ /#educacao [R=301,L]
+RewriteRule ^noticias/?$ /#noticias [R=301,L]
+RewriteRule ^sobre/?$ /#sobre [R=301,L]
+RewriteRule ^contato/?$ /#contato [R=301,L]
+
+# Páginas específicas por público
+RewriteRule ^idosos/?$ /#idosos [R=301,L]
+RewriteRule ^empresarios/?$ /#empresarios [R=301,L]
+RewriteRule ^jovens/?$ /#jovens [R=301,L]
+RewriteRule ^educadores/?$ /#educadores [R=301,L]
+
+# Guias específicos
+RewriteRule ^guia/reclameaqui/?$ /#guia-reclameaqui [R=301,L]
+RewriteRule ^guia/virustotal/?$ /#guia-virustotal [R=301,L]
+RewriteRule ^guia/links/?$ /#identificar-links [R=301,L]
+RewriteRule ^guia/urls/?$ /#identificar-urls [R=301,L]
+
+# Tipos de golpes
+RewriteRule ^golpes/pix/?$ /#golpe-pix [R=301,L]
+RewriteRule ^golpes/whatsapp/?$ /#golpe-whatsapp [R=301,L]
+RewriteRule ^golpes/sites-falsos/?$ /#sites-falsos [R=301,L]
+RewriteRule ^golpes/phishing/?$ /#phishing [R=301,L]
+
+# API endpoints (se implementados)
+RewriteRule ^api/verificar/?$ /api/verificar.php [L]
+RewriteRule ^api/denunciar/?$ /api/denunciar.php [L]
+RewriteRule ^api/noticias/?$ /api/noticias.php [L]
+
+# ===== CONFIGURAÇÕES DE MIME TYPES =====
+
+<IfModule mod_mime.c>
+    # Fontes web
+    AddType application/font-woff .woff
+    AddType application/font-woff2 .woff2
+    AddType application/vnd.ms-fontobject .eot
+    AddType application/x-font-ttf .ttf
+    
+    # Outros tipos
+    AddType application/json .json
+    AddType application/ld+json .jsonld
+    AddType application/manifest+json .webmanifest
+    AddType text/cache-manifest .appcache
+    
+    # Imagens modernas
+    AddType image/webp .webp
+    AddType image/avif .avif
+</IfModule>
+
+# ===== CONFIGURAÇÕES DE ERRO =====
+
+# Páginas de erro customizadas
+ErrorDocument 404 /404.html
+ErrorDocument 403 /403.html
+ErrorDocument 500 /500.html
+
+# ===== CONFIGURAÇÕES ESPECÍFICAS =====
+
+# Prevenir hotlinking de imagens
+RewriteCond %{HTTP_REFERER} !^$
+RewriteCond %{HTTP_REFERER} !^https?://(www\.)?protecaodigitalbrasil\.gov\.br [NC]
+RewriteCond %{HTTP_REFERER} !^https?://(www\.)?google\. [NC]
+RewriteCond %{HTTP_REFERER} !^https?://(www\.)?bing\. [NC]
+RewriteRule \.(jpg|jpeg|png|gif|webp|svg)$ - [F]
+
+# Limitar tamanho de upload (se aplicável)
+LimitRequestBody 10485760
+
+# Configurações de charset
+AddDefaultCharset UTF-8
+
+# Configurações de índice
+DirectoryIndex index.html index.htm
+
+# Desabilitar listagem de diretórios
+Options -Indexes
+
+# Configurações de servidor
+ServerSignature Off
+
+# ===== CONFIGURAÇÕES PWA =====
+
+# Service Worker
+<Files "sw.js">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+    Header set Pragma "no-cache"
+    Header set Expires "0"
+</Files>
+
+# Manifest
+<Files "manifest.json">
+    Header set Content-Type "application/manifest+json"
+</Files>
+
+# ===== CONFIGURAÇÕES DE ACESSIBILIDADE =====
+
+# Permitir CORS para fontes (se necessário)
+<IfModule mod_headers.c>
+    <FilesMatch "\.(ttf|ttc|otf|eot|woff|woff2|font.css)$">
+        Header set Access-Control-Allow-Origin "*"
+    </FilesMatch>
+</IfModule>
+

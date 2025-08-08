@@ -1,0 +1,154 @@
+{
+  "name": "Proteção Digital Brasil",
+  "short_name": "PDB",
+  "description": "Portal brasileiro de vanguarda contra golpes digitais. Verificação em tempo real, orientações especializadas e proteção completa para todos os brasileiros.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#0F172A",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "categories": ["security", "education", "government", "utilities"],
+  "icons": [
+    {
+      "src": "/assets/icons/icon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/assets/icons/icon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/assets/icons/icon-128x128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/assets/icons/icon-144x144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/assets/icons/icon-152x152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/assets/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/assets/icons/icon-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/assets/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Verificar Golpe",
+      "short_name": "Verificar",
+      "description": "Verificar se um link, número ou mensagem é um golpe",
+      "url": "/#verificar",
+      "icons": [
+        {
+          "src": "/assets/icons/shortcut-verificar.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Denunciar",
+      "short_name": "Denunciar",
+      "description": "Denunciar golpes e fraudes",
+      "url": "/#denunciar",
+      "icons": [
+        {
+          "src": "/assets/icons/shortcut-denunciar.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Emergência",
+      "short_name": "Socorro",
+      "description": "Protocolo de emergência para vítimas de golpes",
+      "url": "/#emergencia",
+      "icons": [
+        {
+          "src": "/assets/icons/shortcut-emergencia.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Últimas Ameaças",
+      "short_name": "Notícias",
+      "description": "Ver as últimas ameaças e alertas de segurança",
+      "url": "/#noticias",
+      "icons": [
+        {
+          "src": "/assets/icons/shortcut-noticias.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/assets/screenshots/desktop-home.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Página inicial do Proteção Digital Brasil"
+    },
+    {
+      "src": "/assets/screenshots/mobile-verificador.png",
+      "sizes": "375x667",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Verificador de golpes em dispositivos móveis"
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "protocol_handlers": [
+    {
+      "protocol": "web+protecaodigital",
+      "url": "/verificar?content=%s"
+    }
+  ],
+  "share_target": {
+    "action": "/verificar",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "content",
+      "url": "url"
+    }
+  },
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  }
+}
+
